@@ -258,11 +258,8 @@ MultiConnector_merchant_agent/
 ---
 
 ## 📜 License
-
 Distributed under the **MIT License**. See `LICENSE` for details.
-
 ---
-
 <p align="center">
   Built for E-Commerce & Customer Support AI Agents.
 </p>
